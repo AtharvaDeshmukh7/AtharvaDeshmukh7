@@ -8,7 +8,7 @@
 <h1 align="center">Hi, I'm Atharva Deshmukh 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+Data+Engineer;Building+scalable+data+pipelines+on+AWS;Python+%C2%B7+SQL+%C2%B7+PySpark+%C2%B7+Databricks" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Data+Engineer+%7C+Data+Engineer;Building+scalable+data+pipelines+on+AWS;Python+%C2%B7+SQL+%C2%B7+PySpark+%C2%B7+Databricks" alt="Typing SVG" />
 </p>
 
 <p align="center">
